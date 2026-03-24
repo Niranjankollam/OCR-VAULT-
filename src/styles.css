@@ -1,0 +1,363 @@
+/* ---------- Global ---------- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Inter, Arial, sans-serif;
+  background-color: #eef2f7;
+  color: #1f2937;
+}
+
+.app-container {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ---------- Header ---------- */
+.header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 6px 18px rgba(30, 58, 138, 0.25);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.header p {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ---------- Card Base ---------- */
+.card {
+  padding: 22px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Upload Card ---------- */
+.upload-area {
+  background-color: #ffffff;
+  border-left: 6px solid #2563eb;
+}
+
+.upload-preview {
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+/* ---------- Buttons ---------- */
+.upload-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.upload-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* ---------- Extracted Data ---------- */
+.extracted-card {
+  background-color: #f0f9ff;
+  border-left: 6px solid #38bdf8;
+}
+
+.data-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.data-item {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: inset 0 0 0 1px #e5e7eb;
+}
+
+textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  background: #ffffff;
+}
+
+/* ---------- Search & Filter ---------- */
+.search-filter-section {
+  background: #e0e7ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.search-filter {
+  display: flex;
+  gap: 10px;
+}
+
+.search-filter input,
+.search-filter select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* ---------- Receipt List ---------- */
+.receipt-card {
+  background-color: #f8fafc;
+  border-left: 6px solid #64748b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.status-active {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.status-expired {
+  color: #dc2626;
+  font-weight: 600;
+}
+/* ---------- Smooth Global Transitions ---------- */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* ---------- Card Hover Effect ---------- */
+.card {
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Button Animation ---------- */
+.upload-btn {
+  transition: all 0.3s ease;
+}
+
+.upload-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- Fade In Animation ---------- */
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ---------- Dashboard Summary ---------- */
+.summary-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.summary-card h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.summary-card p {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* Colors */
+.summary-card.total {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.summary-card.active {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.summary-card.expired {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+/* Button Styling */
+.view-btn {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.3s;
+}
+
+.view-btn:hover {
+  background-color: #28a745; /* A standard green color */
+  
+  /* Keep the rest of the styles */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.3s ease; /* Smooth hover effect */
+}
+
+/* Also update the hover state for a darker green */
+.view-btn:hover {
+  background-color: #218838;
+}
+
+/* Ensure table cells align properly */
+table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+/* Status colors */
+.status-active {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.status-expired {
+  color: #dc3545;
+  font-weight: bold;
+}
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #a71d2a;
+}
+
+/* Modal Overlay (Background blur/darkness) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal Box */
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* The Selectable Text Area */
+.ocr-textarea {
+  width: 100%;
+  height: 300px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  resize: none;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.modal-footer {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.copy-btn { background-color: #4caf50; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+.close-btn { background-color: #f44336; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+.close-x { background: none; border: none; font-size: 24px; cursor: pointer; color: #666; }
